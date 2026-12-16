@@ -12,8 +12,9 @@ Personal [Homebrew](https://brew.sh) Cask tap for macOS (Apple Silicon) apps.
 ## Installation
 
 ```bash
-# Tap once (optional — can also install directly via xhugoliu/tap/<cask>)
+# Add and trust this tap (Homebrew 7+ requires trusting third-party taps once)
 brew tap xhugoliu/tap
+brew trust xhugoliu/tap
 
 # Install FilmWM (includes `filmwmctl` CLI symlink)
 brew install --cask --no-quarantine xhugoliu/tap/filmwm

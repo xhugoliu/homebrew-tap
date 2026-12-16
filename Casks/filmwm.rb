@@ -13,7 +13,7 @@ cask "filmwm" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "FilmWM.app"
   binary "#{appdir}/FilmWM.app/Contents/MacOS/filmwmctl"
