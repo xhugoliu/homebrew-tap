@@ -1,6 +1,6 @@
 cask "filmwm" do
-  version "1.0.1"
-  sha256 "9cdd2b4a19393304c5652a805ddc432c9fa81c00480d8f170ff3ac78377e49bf"
+  version "1.0.2"
+  sha256 "0ccdcf4d943a1d56d64ed05e6c859f07aef7b73c0671c47a1927f255ce6533af"
 
   url "https://github.com/xhugoliu/filmwm/releases/download/v#{version}/FilmWM-v#{version}-arm64.dmg"
   name "FilmWM"
