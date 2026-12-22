@@ -2,7 +2,7 @@
 
 # xhugoliu Homebrew Tap
 
-**简体中文** · [English](#en)
+<p align="center"><a href="#en">English</a></p>
 
 面向 macOS（Apple Silicon）应用的个人 [Homebrew](https://brew.sh) Cask 软件源。
 
@@ -50,7 +50,7 @@ brew uninstall --cask --zap filmwm
 
 # xhugoliu Homebrew Tap
 
-[简体中文](#zh) · **English**
+<p align="center"><a href="#zh">简体中文</a></p>
 
 Personal [Homebrew](https://brew.sh) Cask tap for macOS (Apple Silicon) apps.
 
