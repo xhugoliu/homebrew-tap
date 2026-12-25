@@ -1,6 +1,6 @@
 cask "clickey" do
-  version "1.0.11"
-  sha256 "86b28b8738eb903f6b5ba589b961c42becf8c7adb271aba02d08c864f21c0653"
+  version "1.1.0"
+  sha256 "7d8c22a20aaf4c351859f01eef92757b5ab6dfa8ddcc0b8ef4a8ddb6cf283b47"
 
   url "https://github.com/xhugoliu/clickey/releases/download/v#{version}/Clickey_#{version}_aarch64.dmg"
   name "Clickey"
